@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14.021" height="11.332" viewBox="0 0 14.021 11.332">
+  <g id="Groupe_443" data-name="Groupe 443" transform="translate(15223.965 23201.654)">
+    <g id="Groupe_437" data-name="Groupe 437" transform="translate(-15223.965 -23201.654)">
+      <path id="Tracé_1" data-name="Tracé 1" d="M295.89,618.608H283.076a.6.6,0,0,1-.6-.6v-4.663a.6.6,0,0,1,1.207,0v4.06h11.606v-4.06a.6.6,0,0,1,1.207,0V618A.6.6,0,0,1,295.89,618.608Z" transform="translate(-282.472 -607.276)" fill="#75b900"/>
+      <g id="Groupe_2" data-name="Groupe 2" transform="translate(3.2 0)">
+        <g id="Groupe_1" data-name="Groupe 1" transform="translate(0.401 4.384)">
+          <path id="Tracé_4" data-name="Tracé 4" d="M3.524,3.345a.6.6,0,0,1-.356-.117L.247,1.091A.6.6,0,0,1,.96.117l2.92,2.138a.6.6,0,0,1-.357,1.091Z" transform="translate(0 0)" fill="#75b900"/>
+          <path id="Tracé_5" data-name="Tracé 5" d="M.6,3.345A.6.6,0,0,1,.247,2.254L3.168.117a.6.6,0,0,1,.713.974L.96,3.229A.6.6,0,0,1,.6,3.345Z" transform="translate(2.92 0)" fill="#75b900"/>
+        </g>
+        <path id="Tracé_2" data-name="Tracé 2" d="M.6,5.573A.6.6,0,0,1,.177,4.542L4.542.177a.6.6,0,0,1,.854.854L1.031,5.4A.6.6,0,0,1,.6,5.573Z" transform="translate(7.881 3.94) rotate(135)" fill="#75b900"/>
+      </g>
+    </g>
+  </g>
+</svg>
