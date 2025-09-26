@@ -1,0 +1,15 @@
+<svg width="41" height="41" viewBox="0 0 41 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame" clip-path="url(#clip0_3710_8522)">
+<g id="qr code">
+<path id="Ellipse 63" d="M20.5 41C31.8218 41 41 31.8218 41 20.5C41 9.17816 31.8218 0 20.5 0C9.17816 0 0 9.17816 0 20.5C0 31.8218 9.17816 41 20.5 41Z" fill="#EDEDED"/>
+<g id="qr-scan-line">
+<path id="Trac&#195;&#169; 894" d="M27.7741 24.011V27.774H14.2261V24.011H15.7311V26.269H26.2691V24.011H27.7741ZM14.2261 20.247H27.7741V21.752H14.2261V20.247ZM27.7741 17.989H26.2691V15.731H15.7311V17.989H14.2261V14.226H27.7741V17.989Z" fill="#4E107C"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_3710_8522">
+<rect width="41" height="41" fill="white"/>
+</clipPath>
+</defs>
+</svg>

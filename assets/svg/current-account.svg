@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="35.645" height="35.645" viewBox="0 0 35.645 35.645">
+  <g id="Groupe_478" data-name="Groupe 478" transform="translate(-77.91 -232.545)">
+    <g id="Groupe_273" data-name="Groupe 273" transform="translate(77.91 232.545)">
+      <path id="Tracé_583" data-name="Tracé 583" d="M17.822,0A17.822,17.822,0,1,1,0,17.822,17.822,17.822,0,0,1,17.822,0Z" transform="translate(0 0)" fill="#e30572"/>
+    </g>
+    <g id="vip-diamond-line" transform="translate(86.404 241.038)">
+      <path id="Tracé_650" data-name="Tracé 650" d="M0,0H18.6V18.6H0Z" fill="none"/>
+      <path id="Tracé_651" data-name="Tracé 651" d="M3.809,3H14.854a.775.775,0,0,1,.627.319l2.962,4.073a.387.387,0,0,1-.029.49l-8.8,9.532a.387.387,0,0,1-.547.022q-.008-.007-8.82-9.554a.387.387,0,0,1-.029-.49L3.182,3.319A.775.775,0,0,1,3.809,3Zm.4,1.55L2.034,7.533l7.3,7.9,7.3-7.9L14.459,4.55H4.2Z" transform="translate(-0.033 -0.675)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

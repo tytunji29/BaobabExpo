@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+  <g id="Groupe_99" data-name="Groupe 99" transform="translate(0 -0.325)">
+    <g id="Ellipse_15" data-name="Ellipse 15" transform="translate(0 0.325)" fill="#ffc96b" stroke="#ffc96b" stroke-width="1">
+      <circle cx="13" cy="13" r="13" stroke="none"/>
+      <circle cx="13" cy="13" r="12.5" fill="none"/>
+    </g>
+    <g id="_393e46ff" data-name="#393e46ff" transform="translate(-4.39 -44.673)">
+      <path id="Tracé_47" data-name="Tracé 47" d="M16.39,52c.559,0,1.118,0,1.677,0-.1,3-.176,6-.255,8.994H16.6C16.524,57.993,16.437,55,16.39,52Z" fill="#393e46"/>
+      <path id="Tracé_48" data-name="Tracé 48" d="M17.067,173.356c.386-.038.776-.013,1.163-.015.167-.025.267.151.249.3,0,.508.016,1.016-.009,1.523-.045.271-.387.194-.584.209-.317-.041-.732.12-.947-.19.013-.486,0-.97,0-1.455C16.949,173.6,16.938,173.433,17.067,173.356Z" transform="translate(-0.503 -110.983)" fill="#393e46"/>
+    </g>
+  </g>
+</svg>

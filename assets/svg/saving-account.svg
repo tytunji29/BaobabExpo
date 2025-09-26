@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="35.645" height="35.645" viewBox="0 0 35.645 35.645">
+  <g id="Groupe_486" data-name="Groupe 486" transform="translate(-77.91 -232.545)">
+    <g id="Groupe_273" data-name="Groupe 273" transform="translate(77.91 232.545)">
+      <path id="Tracé_583" data-name="Tracé 583" d="M17.822,0A17.822,17.822,0,1,1,0,17.822,17.822,17.822,0,0,1,17.822,0Z" transform="translate(0 0)" fill="#3eb6e7"/>
+    </g>
+    <g id="safe-2-line" transform="translate(87.367 242.001)">
+      <path id="Tracé_652" data-name="Tracé 652" d="M16.729,0H0V16.729H16.729Z" fill="none"/>
+      <path id="Tracé_653" data-name="Tracé 653" d="M4.091,14.5v1.162H5.485v-.929l5.171.862a.349.349,0,0,0,.406-.344v-.983H13.85v1.394h1.394V14.272h.7a.7.7,0,0,0,.7-.7V3.119a.7.7,0,0,0-.7-.7H11.062V1.439a.349.349,0,0,0-.406-.344L3.28,2.325a.7.7,0,0,0-.583.687v1.5H2V5.907h.7v4.879H2V12.18h.7v1.5a.7.7,0,0,0,.583.687ZM15.244,3.816v9.062H11.062V3.816Zm-5.576,10.2-5.576-.93V3.6l5.576-.929V14.02ZM6.531,10.089c.577,0,1.046-.781,1.046-1.743S7.108,6.6,6.531,6.6s-1.046.781-1.046,1.743S5.954,10.089,6.531,10.089Z" transform="translate(-1.303 -0.33)" fill="#fff"/>
+    </g>
+  </g>
+</svg>
